@@ -7,8 +7,8 @@ from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 
 # --- SOZLAMALAR ---
-TOKEN = "TOKENINGIZNI_SHU_YERGA_QO'YING"
-ADMIN_ID = 123456789  # O'z telegram ID'ngizni kiriting
+TOKEN = "8014335358:AAHGoMN6zU8fCJgGhU1Y625PU3KwyAY2cAI"
+ADMIN_ID = 8325726426  # O'z telegram ID'ngizni kiriting
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
